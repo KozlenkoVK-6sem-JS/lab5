@@ -1,0 +1,17 @@
+{
+  "name": "8",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "local": "set ENV_FILE=.env.local&& node main.js",
+    "dev": "set ENV_FILE=.env.dev&& node main.js",
+    "prod": "set ENV_FILE=.env.prod&& node main.js"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  }
+}
